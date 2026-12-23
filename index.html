@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="KASDUNA — Suriye Türkmenlerinin tarihini, kimliğini, toplumsal sorunlarını ve gelecek perspektiflerini ele alan bağımsız fikir ve araştırma dergisi.">
+<meta name="theme-color" content="#102b3b">
+<title>KASDUNA | Bağımsız Fikir ve Araştırma Dergisi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#102b3b;--wine:#762c3b;--paper:#f7f1e9;--muted:#766e68;--line:#d9cec2;--white:#fffdf9;--serif:"Libre Baskerville",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+.topline{border-bottom:1px solid var(--line);font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.topline .wrap{display:flex;justify-content:space-between;padding:11px 0;gap:12px}
+header{background:var(--paper)}
+.brand{padding:28px 0 18px;text-align:center}
+.brand-kicker{font:700 12px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--wine)}
+.brand h1{font:700 clamp(42px,7vw,76px)/1.05 var(--serif);letter-spacing:.04em;margin:8px 0 2px}
+.brand p{font:italic 16px var(--serif);color:var(--wine);margin:8px 0 0}
+nav{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);display:flex;justify-content:center;flex-wrap:wrap;gap:0}
+nav a{padding:13px 19px;font:700 13px var(--sans);letter-spacing:.08em;text-transform:uppercase}
+nav a:hover,nav a.active{color:var(--wine)}
+.hero{padding:26px 0 12px}
+.cover{width:100%;display:block;max-height:520px;object-fit:cover;object-position:center;border:1px solid var(--line)}
+.intro{text-align:center;max-width:850px;margin:26px auto 34px}
+.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--wine);font-weight:700}
+.intro h2{font:700 clamp(25px,4vw,39px)/1.25 var(--serif);margin:10px 0}
+.intro p{font:italic 16px/1.9 var(--serif);color:#4e4a46;margin:0}
+.rule{display:flex;align-items:center;gap:14px;color:var(--wine);margin:25px auto;width:min(420px,80%)}
+.rule:before,.rule:after{content:"";height:1px;background:var(--wine);flex:1}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;border-bottom:1px solid var(--ink);padding-bottom:12px;margin:42px 0 22px}
+.section-head h2{font:700 26px var(--serif);margin:0}
+.section-head span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--wine)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 22px}
+input,select{background:var(--white);border:1px solid var(--line);padding:12px 14px;color:var(--ink);font:14px var(--sans);border-radius:0}
+input{flex:1;min-width:210px}select{min-width:170px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.article{background:var(--white);border:1px solid var(--line);display:flex;flex-direction:column;min-height:280px;transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-3px);box-shadow:0 12px 28px #102b3b12}
+.article-top{height:7px;background:var(--wine)}
+.article-body{padding:22px;display:flex;flex-direction:column;flex:1}
+.tag{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--wine);font-weight:700}
+.article h3{font:700 19px/1.45 var(--serif);margin:12px 0}
+.article p{font-size:13px;color:var(--muted);margin:0 0 18px}
+.meta{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;font-size:11px;color:var(--muted)}
+.read{color:var(--wine);font-weight:700}
+.empty{grid-column:1/-1;text-align:center;padding:35px;color:var(--muted);border:1px dashed var(--line)}
+.about{display:grid;grid-template-columns:1fr 1.4fr;gap:34px;background:#eee5da;padding:30px;margin:55px 0}
+.about h2{font:700 25px var(--serif);margin:4px 0}
+.about p{margin:0;color:#514b46;font-size:14px}
+.quote{font:italic 18px/1.7 var(--serif);color:var(--wine);border-left:2px solid var(--wine);padding-left:20px;margin-top:18px}
+footer{background:var(--ink);color:#f7f1e9;padding:34px 0;margin-top:55px}
+.foot{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot strong{font:700 22px var(--serif);letter-spacing:.08em}
+.foot p{font-size:12px;color:#d5c9bd;margin:5px 0}
+footer a{color:#f2c9c5;text-decoration:underline;text-underline-offset:3px}
+.note{font-size:11px;color:#bfb5aa;max-width:460px}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.topline .wrap{justify-content:center}.topline .wrap span:last-child{display:none}}
+@media(max-width:560px){.wrap{width:min(100% - 26px,1160px)}.brand{padding:23px 0 16px}.brand p{font-size:14px}nav a{padding:11px 10px;font-size:11px}.cover{max-height:300px}.grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.intro p{font-size:14px}.about{padding:22px}}
+</style>
+</head>
+<body>
+<div class="topline"><div class="wrap"><span>Bağımsız Fikir ve Araştırma Dergisi</span><span>Geçmiş · Bugün · Gelecek</span></div></div>
+<header>
+  <div class="brand wrap">
+    <div class="brand-kicker">Bağımsız Fikir ve Araştırma Dergisi</div>
+    <h1>KASDUNA</h1>
+    <p>Geçmişi anlamak, bugünü sorgulamak, geleceği düşünmek</p>
+  </div>
+  <nav aria-label="Ana menü">
+    <a href="#son-yazilar" class="active">Son Yazılar</a><a href="#son-yazilar" data-filter="Tarih">Tarih</a><a href="#son-yazilar" data-filter="Kimlik">Kimlik</a><a href="#son-yazilar" data-filter="Toplum">Toplum</a><a href="#son-yazilar" data-filter="Kültür">Kültür</a><a href="#son-yazilar" data-filter="Siyaset">Siyaset</a><a href="#hakkimizda">Hakkımızda</a>
+  </nav>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <img class="cover" src="kasduna-cover.jpg" alt="KASDUNA dergisinin kale görselli kapak tasarımı">
+    <div class="intro">
+      <div class="eyebrow">Düşünce · Araştırma · Yorum</div>
+      <h2>Bir toplumun hafızasına, bugününe ve yarınına dair</h2>
+      <p>Suriye Türkmenlerinin tarihini, kimliğini, toplumsal meselelerini ve gelecek perspektiflerini ele alan bağımsız bir düşünce ve araştırma platformu.</p>
+      <div class="rule">✥</div>
+    </div>
+  </section>
+
+  <section id="son-yazilar">
+    <div class="section-head"><h2>Yayınlar</h2><span>Fikirler kayıt altına alınır</span></div>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Makale veya konu ara…" aria-label="Yazılarda ara">
+      <select id="category" aria-label="Kategori seç"><option value="">Tüm kategoriler</option><option>Tarih</option><option>Kimlik</option><option>Toplum</option><option>Kültür</option><option>Siyaset</option><option>Gelecek</option><option>Görüş</option><option>Araştırma</option></select>
+    </div>
+    <div class="grid" id="articles">
+      <article class="article" data-category="Tarih"><div class="article-top"></div><div class="article-body"><span class="tag">Tarih · Örnek yazı</span><h3>Suriye Türkmenlerinin tarihine nasıl bakmalıyız?</h3><p>Bu alan, tarihsel hafızayı kaynaklar ve farklı bakış açılarıyla ele alan yazılar için ayrılmıştır.</p><div class="meta"><span>Yazar adı · Tarih</span><a class="read" href="mailto:dergi@ornek.com?subject=KASDUNA%20yazisi">Yazıyı talep et →</a></div></div></article>
+      <article class="article" data-category="Kimlik"><div class="article-top"></div><div class="article-body"><span class="tag">Kimlik · Örnek yazı</span><h3>Dil, kültür ve kolektif kimlik</h3><p>Kimliğin kuşaklar arasında aktarımı, dilin rolü ve kültürel devamlılık üzerine düşünceler.</p><div class="meta"><span>Yazar adı · Tarih</span><a class="read" href="mailto:dergi@ornek.com?subject=KASDUNA%20yazisi">Yazıyı talep et →</a></div></div></article>
+      <article class="article" data-category="Toplum"><div class="article-top"></div><div class="article-body"><span class="tag">Toplum · Örnek yazı</span><h3>Toplumsal hafıza ve ortak gelecek</h3><p>Toplumsal meseleleri, farklı deneyimleri ve çözüm önerilerini tartışmaya açan bir bölüm.</p><div class="meta"><span>Yazar adı · Tarih</span><a class="read" href="mailto:dergi@ornek.com?subject=KASDUNA%20yazisi">Yazıyı talep et →</a></div></div></article>
+      <article class="article" data-category="Kültür"><div class="article-top"></div><div class="article-body"><span class="tag">Kültür · Örnek yazı</span><h3>Yaşayan miras: sözlü kültür ve gelenek</h3><p>Hikâyeler, gelenekler, sanat ve gündelik hayatın kültürel bellekteki yeri.</p><div class="meta"><span>Yazar adı · Tarih</span><a class="read" href="mailto:dergi@ornek.com?subject=KASDUNA%20yazisi">Yazıyı talep et →</a></div></div></article>
+      <article class="article" data-category="Siyaset"><div class="article-top"></div><div class="article-body"><span class="tag">Siyaset · Örnek yazı</span><h3>Bölgesel gelişmeleri anlamak</h3><p>Güncel gelişmeleri bağlamı içinde değerlendiren analiz ve görüş yazıları.</p><div class="meta"><span>Yazar adı · Tarih</span><a class="read" href="mailto:dergi@ornek.com?subject=KASDUNA%20yazisi">Yazıyı talep et →</a></div></div></article>
+      <article class="article" data-category="Gelecek"><div class="article-top"></div><div class="article-body"><span class="tag">Gelecek · Örnek yazı</span><h3>Geleceğe dair sorular ve perspektifler</h3><p>Eğitim, gençlik, kurumsallaşma ve gelecek tasavvuru üzerine fikirler.</p><div class="meta"><span>Yazar adı · Tarih</span><a class="read" href="mailto:dergi@ornek.com?subject=KASDUNA%20yazisi">Yazıyı talep et →</a></div></div></article>
+    </div>
+  </section>
+
+  <section class="about" id="hakkimizda">
+    <div><div class="eyebrow">KASDUNA hakkında</div><h2>Bağımsız düşünceye açık bir alan</h2></div>
+    <div><p>KASDUNA; tarih, kimlik, toplum, kültür, siyaset ve gelecek başlıklarında makale, araştırma, fikir ve görüş yazılarını bir araya getirmeyi amaçlayan bağımsız bir dijital dergidir. Farklı düşüncelere, kaynaklı çalışmalara ve yapıcı tartışmaya alan açar.</p><div class="quote">“Geçmişi anlamak, bugünü sorgulamak, geleceği düşünmek.”</div></div>
+  </section>
+</main>
+<footer><div class="wrap foot"><div><strong>KASDUNA</strong><p>Bağımsız Fikir ve Araştırma Dergisi</p></div><div><p>Yazı ve katkı önerileri için:</p><a href="mailto:dergi@ornek.com">dergi@ornek.com</a></div><div class="note">Bu başlangıç sürümündeki yazılar tasarım örneğidir; gerçek yayın öncesinde kendi makaleleriniz ve iletişim adresinizle değiştirin.</div></div></footer>
+<script>
+const search=document.getElementById('search'), category=document.getElementById('category'), cards=[...document.querySelectorAll('.article')];
+function filter(){const q=search.value.toLocaleLowerCase('tr'), c=category.value;let n=0;cards.forEach(card=>{const ok=(!c||card.dataset.category===c)&&card.innerText.toLocaleLowerCase('tr').includes(q);card.hidden=!ok;if(ok)n++});let empty=document.querySelector('.empty');if(!n){if(!empty){empty=document.createElement('div');empty.className='empty';empty.textContent='Bu ölçütlerle eşleşen yazı bulunamadı.';document.getElementById('articles').append(empty)}}else if(empty)empty.remove()}
+search.addEventListener('input',filter);category.addEventListener('change',filter);
+document.querySelectorAll('nav a[data-filter]').forEach(a=>a.addEventListener('click',()=>{category.value=a.dataset.filter;filter()}));
+</script>
+</body>
+</html>
